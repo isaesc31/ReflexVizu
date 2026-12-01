@@ -73,7 +73,7 @@ void lcdFimRodada() {
 }
 
 
-// ---------- embaralhar ----------
+//  embaralhar 
 
 
 void embaralhar(int arr[], int n) {
@@ -86,7 +86,7 @@ void embaralhar(int arr[], int n) {
 }
 
 
-// ---------- setup ----------
+//  setup 
 
 
 void setup() {
@@ -115,7 +115,7 @@ void setup() {
 }
 
 
-// ---------- loop ----------
+//  loop 
 
 
 void loop() {
@@ -141,7 +141,7 @@ void loop() {
     lcdAguarda(ledAtual + 1);
 
 
-    // ---- aguarda pressão com detecção de botão errado ----
+    //  aguarda pressão com detecção de botão errado 
     unsigned long inicio = millis();
     bool erroOcorreu = false;
 
